@@ -8,7 +8,7 @@ WFT::getInstance()->getTextManager()->registerText(
    string $text,
    Position $position,
    bool $spawnToAll = true,
-   bool $saveText = true // The last argument of the function is 'save to disk' so we defign this as true
+   bool $saveText = true
 );
 ```
 
